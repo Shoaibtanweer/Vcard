@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vCard Generator - Free vCard QR Code Generator</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Create your personalized vCard QR Code instantly with our free, fully responsive vCard QR Code Generator. No backend needed, live preview, download, and share your vCard QR code easily.">
+    <meta name="keywords" content="vCard QR Code Generator, free vCard QR code, QR code generator, contact QR code, digital business card, QR code download, QR code share, QR code live preview">
+    <meta name="author" content="vCard Generator">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://vcard.freeqrcode.site/">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="vCard Generator - Free vCard QR Code Generator">
+    <meta property="og:description" content="Create your personalized vCard QR Code instantly with our free, fully responsive vCard QR Code Generator.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vcard.freeqrcode.site/">
+    <meta property="og:image" content="https://vcard.freeqrcode.site/assets/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="vCard Generator - Free vCard QR Code Generator">
+    <meta name="twitter:description" content="Create your personalized vCard QR Code instantly with our free, fully responsive vCard QR Code Generator.">
+    <meta name="twitter:image" content="https://vcard.freeqrcode.site/assets/images/og-image.jpg">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "vCard Generator",
+        "url": "https://vcard.freeqrcode.site/",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://vcard.freeqrcode.site/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- Header Section -->
+<header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+            <!-- Logo -->
+            <a class="flex items-center space-x-2" href="index.html">
+                <img alt="vCard Generator logo, stylized letter V with QR code elements" class="h-8 w-8 object-contain" src="assets/images/logo.png">
+                <span class="font-bold text-xl text-gray-900 dark:text-gray-100 select-none">vCard Generator</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-6">
+                <!-- QR Tools Dropdown -->
+                <div class="relative">
+                    <button aria-expanded="false" aria-haspopup="true" class="inline-flex items-center space-x-1 text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded">
+                        <span>QR Tools</span>
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </button>
+                    <div class="qr-tools-dropdown">
+                        <ul class="py-1 text-gray-700 dark:text-gray-200">
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://barcode.freeqrcode.site/" rel="noopener" target="_blank">Barcode Generator</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/image.html" rel="noopener" target="_blank">Image to QR Generator</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/pdf.html" rel="noopener" target="_blank">PDF to QR Generator</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/text.html" rel="noopener" target="_blank">Text to QR Generator</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/link.html" rel="noopener" target="_blank">Link to QR Generator</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/number.html" rel="noopener" target="_blank">Number to QR Generator</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Contact Link -->
+                <a class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium" href="contact-page.html">Contact</a>
+                
+                <!-- Dark Mode Toggle -->
+                <button aria-label="Toggle Dark Mode" class="ml-4 p-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400" id="darkModeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center space-x-2">
+                <button aria-label="Toggle Dark Mode" class="p-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400" id="darkModeToggleMobile">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open Menu" class="p-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400" id="mobileMenuButton">
+                    <i class="fas fa-bars fa-lg"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <nav class="md:hidden bg-white dark:bg-gray-800 shadow-lg absolute top-full left-0 right-0 z-40 max-h-0 overflow-hidden transition-all duration-300" id="mobileMenu">
+        <ul class="flex flex-col divide-y divide-gray-200 dark:divide-gray-700">
+            <li>
+                <button aria-expanded="false" aria-haspopup="true" class="w-full text-left px-4 py-3 flex justify-between items-center text-gray-700 dark:text-gray-300 hover:bg-indigo-50 dark:hover:bg-indigo-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    QR Tools
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <ul class="pl-6 bg-gray-50 dark:bg-gray-900 hidden flex-col divide-y divide-gray-200 dark:divide-gray-700">
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://barcode.freeqrcode.site/" rel="noopener" target="_blank">Barcode Generator</a></li>
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/image.html" rel="noopener" target="_blank">Image to QR Generator</a></li>
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/pdf.html" rel="noopener" target="_blank">PDF to QR Generator</a></li>
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/text.html" rel="noopener" target="_blank">Text to QR Generator</a></li>
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/link.html" rel="noopener" target="_blank">Link to QR Generator</a></li>
+                    <li><a class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500" href="https://freeqrcode.site/tools/number.html" rel="noopener" target="_blank">Number to QR Generator</a></li>
+                </ul>
+            </li>
+            <li><a class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-indigo-50 dark:hover:bg-indigo-900" href="contact-page.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <h1 class="text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 mb-4 text-center sm:text-left">vCard Generator</h1>
+        <p class="text-lg text-gray-700 dark:text-gray-300 max-w-3xl mx-auto sm:mx-0 mb-10 text-center sm:text-left">Create your personalized vCard QR Code instantly. Fill in your details, preview your QR code live, and download or share it easily. No I Collected your information , fully functional in your browser.</p>
+        
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Form Section -->
+            <form autocomplete="off" class="space-y-6 bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md" id="vcardForm" novalidate="">
+                <!-- Personal Information Fieldset -->
+                <fieldset class="border border-gray-300 dark:border-gray-700 rounded p-4">
+                    <legend class="text-indigo-600 dark:text-indigo-400 font-semibold mb-4">🧾 Personal Information</legend>
+                    
+                    <!-- Name Fields -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="firstName">First Name</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="firstName" name="firstName" placeholder="John" required="" type="text">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="lastName">Last Name</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="lastName" name="lastName" placeholder="Doe" required="" type="text">
+                        </div>
+                    </div>
+                    
+                    <!-- Email Field -->
+                    <div class="mt-4">
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="email">Email</label>
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="email" name="email" placeholder="john.doe@example.com" required="" type="email">
+                    </div>
+                    
+                    <!-- Phone Field -->
+                    <div class="mt-4">
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="phone">Phone Number</label>
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="phone" name="phone" placeholder="+1 234 567 8900" type="tel">
+                    </div>
+                    
+                    <!-- Address Fields -->
+                    <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="street">Street</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="street" name="street" placeholder="123 Main St" type="text">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="city">City</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="city" name="city" placeholder="New York" type="text">
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="state">State</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="state" name="state" placeholder="NY" type="text">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="country">Country</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="country" name="country" placeholder="USA" type="text">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="pincode">Pin Code</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="pincode" name="pincode" placeholder="10001" type="text">
+                        </div>
+                    </div>
+                    
+                    <!-- Parents Names -->
+                    <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="fatherName">Father's Name</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="fatherName" name="fatherName" placeholder="Robert Doe" type="text">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="motherName">Mother's Name</label>
+                            <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="motherName" name="motherName" placeholder="Jane Doe" type="text">
+                        </div>
+                    </div>
+                    
+                    <!-- Website Field -->
+                    <div class="mt-4">
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="website">Website</label>
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="website" name="website" placeholder="https://example.com" type="url">
+                    </div>
+                    
+                    <!-- Company Info Fields -->
+                    <div class="mt-4 space-y-2">
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300">Company Info</label>
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="companyName" name="companyName" placeholder="Company Name" type="text">
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="jobTitle" name="jobTitle" placeholder="Job Title" type="text">
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="workExperience" name="workExperience" placeholder="Work Experience" type="text">
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="skills" name="skills" placeholder="Skills" type="text">
+                        <input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500" id="otherCompanyInfo" name="otherCompanyInfo" placeholder="Other Information" type="text">
+                    </div>
+                    
+                    <!-- Other Info Field -->
+                    <div class="mt-4">
+                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="otherInfo">Other Info</label>
+                        <textarea class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100 focus:border-indigo-500 focus:ring-indigo-500 resize-y" id="otherInfo" name="otherInfo" placeholder="Notes about yourself" rows="3"></textarea>
+                    </div>
+                </fieldset>
+                
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap gap-3 justify-center sm:justify-start">
+                    <button class="inline-flex items-center px-5 py-2 bg-indigo-600 hover:bg-indigo-700 focus:ring-indigo-500 focus:ring-2 text-white rounded-md font-semibold transition" id="createBtn" type="button">
+                        <i class="fas fa-qrcode mr-2"></i> Create QR Code
+                    </button>
+                    <button class="inline-flex items-center px-5 py-2 bg-green-600 hover:bg-green-700 focus:ring-green-500 focus:ring-2 text-white rounded-md font-semibold transition" id="copyBtn" type="button">
+                        <i class="fas fa-copy mr-2"></i> Copy All Details
+                    </button>
+                    <button class="inline-flex items-center px-5 py-2 bg-blue-600 hover:bg-blue-700 focus:ring-blue-500 focus:ring-2 text-white rounded-md font-semibold transition" id="downloadPngBtn" type="button">
+                        <i class="fas fa-download mr-2"></i> Download QR PNG
+                    </button>
+                    <button class="inline-flex items-center px-5 py-2 bg-purple-600 hover:bg-purple-700 focus:ring-purple-500 focus:ring-2 text-white rounded-md font-semibold transition" id="downloadPdfBtn" type="button">
+                        <i class="fas fa-file-pdf mr-2"></i> Download Info as PDF
+                    </button>
+                    <button class="inline-flex items-center px-5 py-2 bg-red-600 hover:bg-red-700 focus:ring-red-500 focus:ring-2 text-white rounded-md font-semibold transition" id="clearBtn" type="button">
+                        <i class="fas fa-trash-alt mr-2"></i> Clear All
+                    </button>
+                    <button class="inline-flex items-center px-5 py-2 bg-yellow-600 hover:bg-yellow-700 focus:ring-yellow-500 focus:ring-2 text-white rounded-md font-semibold transition" id="shareBtn" type="button">
+                        <i class="fas fa-share-alt mr-2"></i> Share QR Code
+                    </button>
+                </div>
+            </form>
+            
+            <!-- QR Code Preview Section -->
+ <!-- QR Code Preview Section -->
+<section aria-label="QR Code preview and encoded information" class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md flex flex-col items-center">
+    <h2 class="text-xl font-semibold text-indigo-600 dark:text-indigo-400 mb-4">Live QR Code Preview</h2>
+    <div class="w-64 h-64 bg-white dark:bg-gray-900 rounded-md flex items-center justify-center shadow-inner" id="qrCodeContainer">
+        <img alt="Placeholder QR code preview image, 256 by 256 pixels, white background with black QR code pattern" class="max-w-full max-h-full" height="256" id="qrCodeImage" src="https://storage.googleapis.com/a1aa/image/f0626d71-126c-4952-5e52-9531e2a52609.jpg" width="256">
+    </div>
+    <h3 class="mt-6 text-lg font-semibold text-gray-700 dark:text-gray-300">Contact Information</h3>
+    <div class="mt-2 w-full max-w-md bg-gray-100 dark:bg-gray-900 rounded-md p-4 text-sm whitespace-pre-wrap break-words text-gray-800 dark:text-gray-200 max-h-64 overflow-auto" id="encodedInfo"></div>
+    
+    <!-- QR Code Instructions -->
+    <div class="mt-4 qr-instructions">
+        <p>Scan this QR code with any QR scanner to save the contact details to your phone.</p>
+    </div>
+</section>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+            <p class="text-sm text-gray-600 dark:text-gray-400 select-none">©2025 vCard Generator All rights reserved</p>
+            <nav class="flex space-x-6 text-sm">
+                <a class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400" href="privacy-policy.html">Privacy Policy</a>
+                <a class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400" href="term-&-condition.html">Terms & Conditions</a>
+                <a class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400" href="contact-page.html">Support</a>
+            </nav>
+            <a class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm" href="mailto:support@Freeqrcode.site">support@Freeqrcode.site</a>
+        </div>
+    </footer>
+
+    <!-- External JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script defer src="assets/js/main.js"></script>
+</body>
+</html>
